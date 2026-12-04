@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chat assistant for clinics and firms · Stash Camp</title>
+<meta name="description" content="A chat assistant that answers the questions your site can't, captures the visitor's name and number, and hands the conversation to your team.">
+<style>
+  :root{
+    --ink:#14201c; --ink-soft:#4a5b55; --paper:#f7f5ef; --card:#fffdf8;
+    --line:#e2ddd0; --accent:#1f5c45; --accent-soft:#eaf1ec;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    letter-spacing:-.01em;
+  }
+  .wrap{max-width:980px;margin:0 auto;padding:0 22px}
+  header{border-bottom:1px solid var(--line);background:var(--paper)}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0}
+  .brand{font-weight:600;letter-spacing:.02em}
+  .brand span{color:var(--ink-soft);font-weight:400}
+  .btn{
+    display:inline-block;background:var(--accent);color:#fff;text-decoration:none;
+    padding:13px 22px;border-radius:8px;font-weight:600;font-size:16px;border:1px solid var(--accent);
+  }
+  .btn.ghost{background:transparent;color:var(--accent)}
+  .hero{padding:64px 0 46px;max-width:720px}
+  h1{font-size:44px;line-height:1.12;margin:0 0 20px;letter-spacing:-.03em;font-weight:700}
+  .lede{font-size:20px;color:var(--ink-soft);margin:0 0 28px}
+  .hero-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+  .note{font-size:14px;color:var(--ink-soft);margin-top:14px}
+  section{padding:44px 0;border-top:1px solid var(--line)}
+  h2{font-size:26px;letter-spacing:-.02em;margin:0 0 10px}
+  h3{font-size:18px;margin:0 0 6px}
+  p{margin:0 0 14px}
+  .muted{color:var(--ink-soft)}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+  .list{margin:0;padding:0;list-style:none}
+  .list li{position:relative;padding-left:26px;margin-bottom:10px}
+  .list li::before{content:"";position:absolute;left:0;top:.55em;width:9px;height:9px;border-radius:2px;background:var(--accent)}
+  .list.x li::before{background:#b9b2a0}
+  .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+  .plan{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px 22px;display:flex;flex-direction:column}
+  .plan.mid{border-color:var(--accent);box-shadow:0 8px 24px rgba(31,92,69,.08)}
+  .plan .price{font-size:34px;font-weight:700;letter-spacing:-.03em;margin:8px 0 2px}
+  .plan .price small{font-size:15px;font-weight:400;color:var(--ink-soft);letter-spacing:0}
+  .plan ul{margin:16px 0 0;padding:0;list-style:none;font-size:15px;color:var(--ink-soft)}
+  .plan ul li{padding:7px 0;border-top:1px solid var(--line)}
+  .tag{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:600}
+  .guarantee{background:var(--accent-soft);border:1px solid #cfe0d5;border-radius:12px;padding:24px 26px}
+  .guarantee p:last-child{margin:0}
+  .cta{text-align:left;padding:52px 0 64px}
+  footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:14px;color:var(--ink-soft)}
+  @media (max-width:760px){
+    h1{font-size:32px}
+    .lede{font-size:18px}
+    .two,.plans{grid-template-columns:1fr}
+    .hero{padding:40px 0 30px}
+    section{padding:32px 0}
+    .bar{flex-wrap:wrap}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <div class="brand">Stash Camp <span>· chat assistant</span></div>
+    <a class="btn ghost" href="#plans">See plans</a>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <div class="hero">
+    <h1>Your site answers questions at 3pm. Your visitors ask at 9pm.</h1>
+    <p class="lede">A chat assistant that sits on your website, answers what people actually ask, and takes their name and number before they leave. You get the message by email the moment it happens.</p>
+    <div class="hero-actions">
+      <a class="btn" href="#audit">Get a free audit of your site</a>
+      <a class="btn ghost" href="#plans">See plans</a>
+    </div>
+    <p class="note">No call required to get the audit. It arrives by email in one working day. Pay by PayPal, Revolut or Wise.</p>
+  </div>
+
+  <section>
+    <h2>What you lose today</h2>
+    <p class="muted">Almost every small business site has the same two holes.</p>
+    <div class="two">
+      <div>
+        <h3>The form is a one way door</h3>
+        <p class="muted">Someone opens your contact page, sees a blank box and a phone number, and decides to come back later. Most never do. You have no idea they were there.</p>
+      </div>
+      <div>
+        <h3>Nobody is there after hours</h3>
+        <p class="muted">Your busiest question hours are evenings and weekends. That is exactly when no one is at the desk, and when the other clinic down the road is one tap away.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>What the assistant does</h2>
+    <ul class="list">
+      <li>Answers from your own content: services, prices, opening hours, parking, insurance, what to bring to a first visit.</li>
+      <li>Asks for a name and a phone number or email before the conversation ends, then emails it to you.</li>
+      <li>Books an appointment into your calendar when you want it to (Growth and up).</li>
+      <li>Hands the conversation to a person the moment it stops being routine.</li>
+      <li>Stays inside the site's look. No new page, no rebuild, one line of script on your site.</li>
+    </ul>
+    <p class="note">Set up in a week. We read your site, you correct anything wrong, then it goes live.</p>
+  </section>
+
+  <section id="plans">
+    <h2>Plans</h2>
+    <p class="muted">Monthly, no setup fee, cancel whenever you like. Prices in US dollars.</p>
+    <div class="plans">
+
+      <div class="plan">
+        <div class="tag">Starter</div>
+        <div class="price">$79<small> / month</small></div>
+        <p class="muted" style="font-size:15px;margin:0">For one site that needs to stop losing enquiries.</p>
+        <ul>
+          <li>Assistant trained on up to 20 pages</li>
+          <li>Captures name, email and phone</li>
+          <li>Lead sent to your inbox instantly</li>
+          <li>Monthly report of questions asked</li>
+        </ul>
+      </div>
+
+      <div class="plan mid">
+        <div class="tag">Growth</div>
+        <div class="price">$149<small> / month</small></div>
+        <p class="muted" style="font-size:15px;margin:0">For a practice or firm that wants bookings, not just messages.</p>
+        <ul>
+          <li>Everything in Starter</li>
+          <li>Appointment booking into your calendar</li>
+          <li>SMS alert when a lead arrives</li>
+          <li>Up to 60 pages, prices and policies</li>
+          <li>Retraining every quarter</li>
+        </ul>
+      </div>
+
+      <div class="plan">
+        <div class="tag">Multi site</div>
+        <div class="price">$249<small> / month</small></div>
+        <p class="muted" style="font-size:15px;margin:0">For two or three locations under one owner.</p>
+        <ul>
+          <li>Everything in Growth</li>
+          <li>Up to three sites or locations</li>
+          <li>One shared lead inbox</li>
+          <li>Priority changes, same working day</li>
+        </ul>
+      </div>
+
+    </div>
+    <p class="note">Extra site beyond three: $59 a month. Languages beyond English on request.<br>Pay by PayPal, Revolut or Wise. Billed monthly, cancel any time.</p>
+  </section>
+
+  <section>
+    <h2>What it will not do</h2>
+    <p class="muted">You should know this before you pay anything.</p>
+    <ul class="list x">
+      <li>It does not replace your staff. It answers the repeat questions and takes details so a person can call back.</li>
+      <li>It is only as right as the information you give it. If your prices are not on the site, it will not invent them.</li>
+      <li>Booking works with the calendars we can connect to. If yours is unusual, we will tell you before you sign up.</li>
+      <li>We are a small studio, and we say so. You deal with the person who built it, not a call centre.</li>
+    </ul>
+  </section>
+
+  <section id="audit" class="cta">
+    <h2>Start with the free audit</h2>
+    <p class="muted">Send the address of your site. You get one page back: the three questions your visitors most likely ask that your site does not answer, and what a chat assistant would say to each. No call, no sign up.</p>
+    <p><a class="btn" href="mailto:stashcamp@gmail.com?subject=Audit%20request">Email stashcamp@gmail.com</a></p>
+    <p class="note">Write "audit" in the subject and paste your site address. One working day.</p>
+  </section>
+
+</div>
+
+<footer>
+  <div class="wrap">
+    Stash Camp · stashcamp@gmail.com · Cairo, Egypt<br>
+    Working hours overlap UK and US mornings. Replies within one working day.
+  </div>
+</footer>
+
+</body>
+</html>
